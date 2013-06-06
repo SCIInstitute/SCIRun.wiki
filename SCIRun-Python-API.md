@@ -15,6 +15,14 @@
   * Coming in milestone G.
 
 ### Classes
-* `PyModule`
+* `PyModule` 
+  * Properties
+    * `id`
+      * Returns string id of the module
+    * `stateVars`
+      * Returns names of settable fields of module's UI
+    * `input`
+      * Returns input `PyPorts` object
+
 * `PyPorts`
 * `PyPort`
