@@ -16,20 +16,20 @@
 
 ### Classes
 * `PyModule` properties and methods
-  * property `id`
+   * property `id`
       * Returns string id of the module
-  * property `stateVars`
-    * Returns names of settable fields of module's UI
-  * property `input`
-    * Returns input `PyPorts` object
-  * property `output`
-    * Returns output `PyPorts` object
-  * method `showUI()`
-    * Shows the UI of the module.
-  * method `hideUI()`
-    * Hides the UI of the module.
-  * method `__getattr__`/`__setattr__`
-    * This overridden pair of methods allow the user to set arbitrary state variables of the module, i.e., the values in the UI, via their official state names. (FUTURE FEATURE: a hotkey to view the official state names of every part of the UI).
+   * property `stateVars`
+      * Returns names of settable fields of module's UI
+   * property `input`
+      * Returns input `PyPorts` object
+   * property `output`
+      * Returns output `PyPorts` object
+   * method `showUI()`
+      * Shows the UI of the module.
+   * method `hideUI()`
+      * Hides the UI of the module.
+   * method `__getattr__`/`__setattr__`
+      * This overridden pair of methods allow the user to set arbitrary state variables of the module, i.e., the values in the UI, via their official state names. (FUTURE FEATURE: a hotkey to view the official state names of every part of the UI).
 
 * `PyPorts`
 * `PyPort`
