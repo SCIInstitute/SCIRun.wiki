@@ -17,7 +17,7 @@
 ### Classes
 * `PyModule` properties and methods
   * property `id`
-    * Returns string id of the module
+      * Returns string id of the module
   * property `stateVars`
     * Returns names of settable fields of module's UI
   * property `input`
