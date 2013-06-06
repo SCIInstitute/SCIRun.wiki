@@ -32,4 +32,12 @@
       * This overridden pair of methods allow the user to set arbitrary state variables of the module, i.e., the values in the UI, via their official state names. (FUTURE FEATURE: a hotkey to view the official state names of every part of the UI).
 
 * `PyPorts`
+   * Access a port from this list-like object either by index: `mod.output[0]`, or by name: `mod.output.Field`
+   * The len() function is also supported to query number of ports: `len(mod.output)`
+
 * `PyPort`
+   * properties `name`, `type`, `isInput`
+      * Return basic properties of the port
+   * operator `>>` 
+      * The way to connect modules. Use as an infix operator between output port and input port, for instance: `mod1.output[0] >> mod2.input.InputField`
+      
