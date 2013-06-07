@@ -1,10 +1,12 @@
+The API contains global functions for network editing, and exposes objects that wrap the corresponding SCIRun Dataflow C++ objects. 
+
 ### Global functions
 * `addModule("ModuleName")`
   * Adds a new instance of a module to the network. Returns a `PyModule` object.
 * `removeModule(ModuleId)`
   * Removes a module by id. Obtain the id from the `PyModule` object you want to remove.
 * `modules()`
-  * Returns a list of the current modules in the network.
+  * Returns a list of the current modules in the network. (return type `PyModule[]`)
 * `executeAll()`
   * Executes the entire network.
 * `saveNetwork("filename")`
@@ -32,7 +34,7 @@
       * This overridden pair of methods allow the user to set arbitrary state variables of the module, i.e., the values in the UI, via their official state names. (FUTURE FEATURE: a hotkey to view the official state names of every part of the UI).
 
 * `PyPorts`
-   * Access a port from this list-like object either by index: `mod.output[0]`, or by name: `mod.output.Field`
+   * Access a port from this list-like object either by index: `mod.output[0]`, or by name: `mod.output.Field`. Returns a `PyPort` object.
    * The len() function is also supported to query number of ports: `len(mod.output)`
 
 * `PyPort`
