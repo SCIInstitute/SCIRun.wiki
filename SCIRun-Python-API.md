@@ -41,5 +41,7 @@ The API contains global functions for network editing, and exposes objects that 
    * properties `name`, `type`, `isInput`
       * Return basic properties of the port
    * operator `>>` 
-      * The way to connect modules. Use as an infix operator between output port and input port, for instance: `mod1.output[0] >> mod2.input.InputField`
-      
+      * The way to connect modules. Use as an infix operator between output port and input port, for instance: 
+         * By index: `mod1.output[0] >> mod2.input[1]`
+         * By name: `mod1.output.OutputField >> mod2.input.InputField`
+         * Combo approach: `mod1.output[0] >> mod2.input.InputField`
