@@ -45,3 +45,6 @@ The API contains global functions for network editing, and exposes objects that 
          * By index: `mod1.output[0] >> mod2.input[1]`
          * By name: `mod1.output.OutputField >> mod2.input.InputField`
          * Combo approach: `mod1.output[0] >> mod2.input.InputField`
+   * method `connect`
+      * Alternative to `operator>>`:
+         * `mod1.output[0].connect(mod2.input[0])`
