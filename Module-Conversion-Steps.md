@@ -62,9 +62,20 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
   * Example: 
 30. The algorithm test should compile now. Here is where you can test your algorithm code without having to instantiate a network, module, the UI, or anything else. If you have some easy base cases to test, or want to bring in some (small) data files to test with, the unit testing framework can handle all of that easily. We simply won't accept untested code into SCIRun 5, so the extra effort here is necessary. Talk to the dev team for assistance.
 
-
 ### Phase D: Module conversion
+1. The module header file is a new concept. SCIRun 4's modules are not "includable" since the class declarations are in the source file lumped in with the implementation. The new version is taking advantage of some declarative techniques to do away with the module XML port definition file and keep port names synchronized. Thus there is a standard template for module headers:
 
+    <code>class SCISHARE ModuleClassName : public Dataflow::Networks::Module,<br>
+      public InputPortSpec,<br>
+      public OutputPortSpec<br>
+    {<br>
+    public:<br>
+      ModuleClassName();<br>
+      virtual void execute();<br>
+      INPUT_PORT_DESCs<br>
+      OUTPUT_PORT_DESCs<br>
+    };<br>
+</code>
 
 
 
