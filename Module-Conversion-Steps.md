@@ -56,7 +56,11 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
   * Example: 
 27. Decide what you want to name the input/output values of the algorithm. They will need Name objects to enable provenance.
   * Example:
-28. 
+28. Define the name objects, using the same string as the identifier. Don't just use "Input" and "Output", this is a chance to self-document your algorithm.
+  * Example:
+29. Fix const-correctness of the run() method, and include `AlgorithmPreconditions.h`.
+  * Example: 
+30. The algorithm test should compile now. Here is where you can test your algorithm code without having to instantiate a network, module, the UI, or anything else. If you have some easy base cases to test, or want to bring in some (small) data files to test with, the unit testing framework can handle all of that easily. We simply won't accept untested code into SCIRun 5, so the extra effort here is necessary. Talk to the dev team for assistance.
 
 
 ### Phase 4: Module conversion
