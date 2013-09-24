@@ -45,14 +45,15 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
   * Example:
 22. There is a chance that you encounter a compiler error related to another interface change or utility library code that is not enabled yet. In this case, contact @dcwhite and he will work with you on your branch to enable the code you need.
 
-### Phase 3: Algorithm Upgrading and testing
+### Phase 3: Algorithm upgrading and testing
+
 23. Open the algorithm unit test source file created in step 9. Create a dummy test similar to the following:
   * `TEST(AlignMeshBoundingBoxesAlgoTests, Foo)
   {
     AlignMeshBoundingBoxesAlgo algo;
     FAIL() << "TODO"; 
   }`
-
+24. Make sure proper includes are made. It should fail to compile, with error "cannot instantiate abstract class". This is due to the new generic algorithm interface created to simplify module testing. Writing this new method is straightforward, and may even be automated in the future.
 
 
 
