@@ -13,3 +13,7 @@
   * Example: `AlignMeshBoundingBoxes` uses `AlignMeshBoundingBoxes.h/.cc` under `src/Core/Algorithms/Legacy/Fields/TransformMesh`, the files are already there.
 8. Enable/add the algorithm source files to the correct CMake project.
   * Example: `src/Core/Algorithms/Legacy/Fields/CMakeLists.txt` is edited to enable `TransformMesh/AlignMeshBoundingBoxes.cc` and add `TransformMesh/AlignMeshBoundingBoxes.h` (Most algorithm header files are not part of the CMakeLists file already and need to be added).
+9. Repeat step 4 for the Algorithm code. Everything needs test code.
+  * Example: The new algorithm tests will go under `src/Core/Algorithms/Field/Tests`. An existing test file is copied into the new file `AlignMeshBoundingBoxesAlgoTests.cc`, and it is added to the CMake file.
+10. Your CMake config should be valid, and it is time to make a commit. It's good to separate the file additions and CMake changes from actual code changes in the history.
+  * Example: ![Step10](http://www.sci.utah.edu/devbuilds/scirun5/moduleConversionStep10.PNG)
