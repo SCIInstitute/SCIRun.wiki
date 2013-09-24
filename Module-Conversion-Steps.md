@@ -20,10 +20,33 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
 10. Your CMake config should be valid, and it is time to make a commit. It's good to separate the file additions and CMake changes from actual code changes in the history.
   * Example: ![Step10](http://www.sci.utah.edu/devbuilds/scirun5/moduleConversionStep10.PNG)
 
-### Phase 2: Module conversion
+### Phase 2: Algorithm conversion
+
+11. Regenerate your project files and start a build. Most likely the algorithm class will fail to compile. The steps to get it compiling generally break down like this:
+12. Fix/delete unneeded include paths.
+  * Example: 
+13. Update namespaces.
+  * Example: 
+14. Update the base class for the Algorithm type.
+  * Example: 
+15. Move all implementation to the .cc file.
+  * Example: 
+16. The Algorithm parameter interfaces are centralized under one set of methods, `addParameter/get/set`. They don't take raw strings anymore, but need an object defined as a key for each parameter. Use a static member variable for each parameter name.
+  * Examples: 
+17. The algo_start/end interface is removed, instead use `ScopedAlgorithmStatusReporter`.
+  * Example:
+18. 
 
 
-### Phase 3: Algorithm conversion
+
+
+
+
+
+
+### Phase 3: Module conversion
+
+
 
 
 ### Phase 4: Factory hook-up
