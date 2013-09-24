@@ -35,7 +35,11 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
   * Examples: 
 17. The algo_start/end interface is removed, instead use `ScopedAlgorithmStatusReporter`.
   * Example:
-18. 
+18. Interface changes due switch from `LockingHandle` to `boost::shared_ptr`
+  * Example:
+19. Certain functions are not available yet, for now macro out their calls (TODO: this step needs to go away soon).
+  * Example:
+20. `asVector()` calls need to be removed.
 
 
 
