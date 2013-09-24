@@ -49,12 +49,17 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
 
 23. Open the algorithm unit test source file created in step A-9. Create a dummy test similar to the following:
   * `TEST(AlignMeshBoundingBoxesAlgoTests, Foo)
-  {
-    AlignMeshBoundingBoxesAlgo algo;
-    FAIL() << "TODO"; 
-  }`
+    {
+      AlignMeshBoundingBoxesAlgo algo;
+      FAIL() << "TODO"; 
+    }`
+  * Example: 
 24. Make sure proper includes are made. It should fail to compile, with error "cannot instantiate abstract class". This is due to the new generic algorithm interface created to simplify module testing. Writing this new method is straightforward, and may even be automated in the future.
-
+25. First, declare the generic algorithm method in the header file.
+  * Example.
+26. Next, create the shell of the implementation in the source file.
+  * Example: 
+27. 
 
 
 ### Phase 4: Module conversion
