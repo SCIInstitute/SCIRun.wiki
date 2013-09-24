@@ -1,4 +1,4 @@
-This step-by-step guide walks you through conversion of a module from SCIRun 4 to SCIRun 5. At this time, it only covers modules without a UI screen. Before you begin, make sure you are on your own git branch and NOT on master; master commits are for project admins only.
+This step-by-step guide walks you through conversion of a module from SCIRun 4 to SCIRun 5. At this time, it only covers modules without a UI screen. **Before you begin, make sure you are on your own git branch and NOT on master; master commits are for project admins only.**
 
 ### Phase A: Physical file preparation
 1. Copy the module's C++ source file into the correct path. Look under `src/Modules/Legacy` to see if it is already there.
