@@ -1,1 +1,3 @@
-Will be filled in when Dan returns, 9/27.
+1. Copy module C++ source file into correct path. Look under src/Modules/Legacy to see if it is already there.
+2. Make a copy of the file SCIRunGUIPrototype/src/Modules/Legacy/Fields/CalculateGradients.h and rename it using the same name as the module. It will act as a template for the newly-required module header file.
+3. Edit the corresponding CMakeLists.txt file to both (a) enable/add the module .cc file, and (b) add the newly-created module header file.
