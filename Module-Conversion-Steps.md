@@ -20,7 +20,7 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
 10. Your CMake config should be valid, and it is time to make a commit. It's good to separate the file additions and CMake changes from actual code changes in the history.
   * Example: ![Step10](http://www.sci.utah.edu/devbuilds/scirun5/moduleConversionStep10.PNG)
 
-### Phase 2: Algorithm conversion
+### Phase 2: Algorithm compilation
 
 11. Regenerate your project files and start a build. Most likely the algorithm class will fail to compile. The steps to get it compiling generally break down like this:
 12. Fix/delete unneeded include paths.
@@ -45,13 +45,18 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
   * Example:
 22. There is a chance that you encounter a compiler error related to another interface change or utility library code that is not enabled yet. In this case, contact @dcwhite and he will work with you on your branch to enable the code you need.
 
+### Phase 3: Algorithm Upgrading and testing
+23. Open the algorithm unit test source file created in step 9. Create a dummy test similar to the following:
+  * `TEST(AlignMeshBoundingBoxesAlgoTests, Foo)
+  {
+    AlignMeshBoundingBoxesAlgo algo;
+    FAIL() << "TODO"; 
+  }`
 
 
 
 
-
-
-### Phase 3: Module conversion
+### Phase 4: Module conversion
 
 
 
@@ -59,7 +64,9 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
 ### Phase 4: Factory hook-up
 
 
+
+### Phase 3: Algorithm Testing
+
 ### Phase 5: Sanity check 
 
 
-### Phase 6: Testing
