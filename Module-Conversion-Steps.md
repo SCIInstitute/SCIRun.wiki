@@ -1,3 +1,5 @@
+This step-by-step guide walks you through conversion of a module from SCIRun 4 to SCIRun 5. At this time, it only covers modules without a UI screen.
+
 ### Phase 1: Physical file preparation
 1. Copy the module's C++ source file into the correct path. Look under `src/Modules/Legacy` to see if it is already there.
   * Example: `src/Modules/Legacy/Fields/AlignMeshBoundingBoxes.cc` is already checked in, so nothing to do.
@@ -17,3 +19,11 @@
   * Example: The new algorithm tests will go under `src/Core/Algorithms/Field/Tests`. An existing test file is copied into the new file `AlignMeshBoundingBoxesAlgoTests.cc`, and it is added to the CMake file.
 10. Your CMake config should be valid, and it is time to make a commit. It's good to separate the file additions and CMake changes from actual code changes in the history.
   * Example: ![Step10](http://www.sci.utah.edu/devbuilds/scirun5/moduleConversionStep10.PNG)
+
+### Phase 2: Module conversion
+
+
+### Phase 3: Algorithm conversion
+
+
+### Phase 4: Factory hook-up
