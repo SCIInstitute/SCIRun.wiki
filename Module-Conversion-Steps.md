@@ -27,3 +27,9 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
 
 
 ### Phase 4: Factory hook-up
+
+
+### Phase 5: Sanity check 
+
+
+### Phase 6: Testing
