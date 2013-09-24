@@ -1,4 +1,4 @@
-This step-by-step guide walks you through conversion of a module from SCIRun 4 to SCIRun 5. At this time, it only covers modules without a UI screen.
+This step-by-step guide walks you through conversion of a module from SCIRun 4 to SCIRun 5. At this time, it only covers modules without a UI screen. Before you begin, make sure you are on your own git branch and NOT on master; master commits are for project admins only.
 
 ### Phase A: Physical file preparation
 1. Copy the module's C++ source file into the correct path. Look under `src/Modules/Legacy` to see if it is already there.
@@ -63,17 +63,17 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
 30. The algorithm test should compile now. Here is where you can test your algorithm code without having to instantiate a network, module, the UI, or anything else. If you have some easy base cases to test, or want to bring in some (small) data files to test with, the unit testing framework can handle all of that easily. We simply won't accept untested code into SCIRun 5, so the extra effort here is necessary. Talk to the dev team for assistance.
 
 
-### Phase 4: Module conversion
+### Phase D: Module conversion
 
 
 
 
-### Phase 4: Factory hook-up
+### Phase E: Factory hook-up
 
 
 
-### Phase 3: Algorithm Testing
+### Phase F: Module Testing
 
-### Phase 5: Sanity check 
+### Phase G: Sanity check 
 
 
