@@ -7,5 +7,5 @@
 4. Under `src/Modules/X/Tests`, where X is the general category of your module, add a unit test source file both to the filesystem and to the corresponding `CMakeLists.txt` file. 
   * Example: Unit tests for the Legacy modules are separated from the Legacy directories to aid file diffing. Thus, a file `AlignMeshBoundingBoxesTests.cc` was added to `src/Modules/Fields/Tests`, and then added to the project using CMake. `GetFieldBoundaryTests.cc` was copied to create the new file; it will be edited in a later step.
 5. At this point, the CMake project structure should be valid (although the projects won't build), and your git changeset should look like this: ![Step 5](http://www.sci.utah.edu/devbuilds/scirun5/moduleConversionStep5.PNG)
-6. CHECKPOINT: If there is no corresponding Algorithm class for your module, there is a limit on the size of its execute() method of 5 lines. Otherwise, a separate Algorithm class is required to be extracted from the Module's implementation.
+6. **CHECKPOINT**: If there is no corresponding Algorithm class for your module, there is a limit on the size of its `execute()` method of 5 lines. Otherwise, a separate Algorithm class is required to be extracted from the Module's implementation.
 7. 
