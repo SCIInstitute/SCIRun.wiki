@@ -1,4 +1,4 @@
-1. Copy module C++ source file into correct path. Look under `src/Modules/Legacy` to see if it is already there.
+1. Copy the module's C++ source file into the correct path. Look under `src/Modules/Legacy` to see if it is already there.
   * Example: `src/Modules/Legacy/Fields/AlignMeshBoundingBoxes.cc` is already checked in, so nothing to do.
 2. Make a copy of the file `SCIRunGUIPrototype/src/Modules/Legacy/Fields/CalculateGradients.h` (TODO: general header template) and rename it using the same name as the module. It will act as a template for the newly-required module header file.
   * Example: Copied `CalculateGradients.h` to `AlignMeshBoundingBoxes.h`.
