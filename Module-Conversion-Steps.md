@@ -1,6 +1,6 @@
 This step-by-step guide walks you through conversion of a module from SCIRun 4 to SCIRun 5. At this time, it only covers modules without a UI screen.
 
-### Phase 1: Physical file preparation
+### Phase A: Physical file preparation
 1. Copy the module's C++ source file into the correct path. Look under `src/Modules/Legacy` to see if it is already there.
   * Example: `src/Modules/Legacy/Fields/AlignMeshBoundingBoxes.cc` is already checked in, so nothing to do.
 2. Make a copy of the file `SCIRunGUIPrototype/src/Modules/Legacy/Fields/CalculateGradients.h` (TODO: general header template) and rename it using the same name as the module. It will act as a template for the newly-required module header file.
@@ -20,7 +20,7 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
 10. Your CMake config should be valid, and it is time to make a commit. It's good to separate the file additions and CMake changes from actual code changes in the history.
   * Example: ![Step10](http://www.sci.utah.edu/devbuilds/scirun5/moduleConversionStep10.PNG)
 
-### Phase 2: Algorithm compilation
+### Phase B: Algorithm compilation
 
 11. Regenerate your project files and start a build. Most likely the algorithm class will fail to compile. The steps to get it compiling generally break down like this:
 12. Fix/delete unneeded include paths.
@@ -45,9 +45,9 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
   * Example:
 22. There is a chance that you encounter a compiler error related to another interface change or utility library code that is not enabled yet. In this case, contact @dcwhite and he will work with you on your branch to enable the code you need.
 
-### Phase 3: Algorithm upgrading and testing
+### Phase C: Algorithm upgrading and testing
 
-23. Open the algorithm unit test source file created in step 9. Create a dummy test similar to the following:
+23. Open the algorithm unit test source file created in step A-9. Create a dummy test similar to the following:
   * `TEST(AlignMeshBoundingBoxesAlgoTests, Foo)
   {
     AlignMeshBoundingBoxesAlgo algo;
