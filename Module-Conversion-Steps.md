@@ -43,7 +43,7 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
   * Example:
 21. The interface for deep-copying a field/mesh has changed.
   * Example:
-22.
+22. There is a chance that you encounter a compiler error related to another interface change or utility library code that is not enabled yet. In this case, contact @dcwhite and he will work with you on your branch to enable the code you need.
 
 
 
