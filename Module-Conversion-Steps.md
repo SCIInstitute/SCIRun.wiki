@@ -40,7 +40,10 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
 19. Certain functions are not available yet, for now macro out their calls (TODO: this step needs to go away soon).
   * Example:
 20. `asVector()` calls need to be removed.
-
+  * Example:
+21. The interface for deep-copying a field/mesh has changed.
+  * Example:
+22.
 
 
 
