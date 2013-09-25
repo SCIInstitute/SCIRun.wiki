@@ -80,7 +80,11 @@ This step-by-step guide walks you through conversion of a module from SCIRun 4 t
 
 
 ### Phase E: Factory hook-up
-
+1. There should exist a basic module instantiation unit test that is failing at this point. Now we can properly hook up module creation in the factory. Open src/Modules/Factory/HardCodedModuleFactory.cc.
+2. Add the module include path.
+  * Example:
+3. Add one line of code to register your module. (TODO: this step will be simplified further soon)
+  * Example:
 
 
 ### Phase F: Module Testing
