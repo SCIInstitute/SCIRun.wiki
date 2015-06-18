@@ -1,4 +1,4 @@
-Welcome to the SCIRunGUIPrototype wiki!
+Welcome to the SCIRun wiki!
 
 For binaries, click here:
 http://sci.utah.edu/devbuilds/scirun5/
