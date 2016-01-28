@@ -1,6 +1,4 @@
-TODO TODO TODO 
-
-The API contains global functions for network editing, module state modification, and data object extraction and insertion.
+The API contains global functions for network editing, file management, module state modification, and data object extraction and insertion.
 
 ## Global functions
 ### Network editing
@@ -16,6 +14,18 @@ The API contains global functions for network editing, module state modification
   * Connects ports between two modules by index. From is the output, To is the input. 
 * `scirun_disconnect_modules("ModuleIDFrom", fromIndex, "ModuleIDTo", toIndex)`
   * Used to disconnect two modules, with the same syntax as connecting.
+
+### Network file management
+* `scirun_save_network("Filename.srn5")`
+  * Saves the current network file.
+* `scirun_load_network("Filename.srn5")`
+  * Loads the specified network file.
+* `scirun_import_network("Filename.srn")`
+  * Imports the specified v4 network file.
+* `scirun_quit()`
+  * Enables quitting SCIRun after the next network execution is complete.
+* `scirun_force_quit()`
+  * Quits SCIRun immediately.
 
 ### Module state editing
 * `scirun_get_module_state("ModuleID", "StateVariableName")`
@@ -41,14 +51,3 @@ The API contains global functions for network editing, module state modification
 * `scirun_get_module_input_value_by_index("ModuleID", portIndex)`
   * Returns a Python object containing a copy of the data on the specified input port, by index.
 
-### Network file management
-* `scirun_save_network("Filename.srn5")`
-  * Saves the current network file.
-* `scirun_load_network("Filename.srn5")`
-  * Loads the specified network file.
-* `scirun_import_network("Filename.srn")`
-  * Imports the specified v4 network file.
-* `scirun_quit()`
-  * Enables quitting SCIRun after the next network execution is complete.
-* `scirun_force_quit()`
-  * Quits SCIRun immediately.
