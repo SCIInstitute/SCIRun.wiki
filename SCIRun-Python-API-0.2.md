@@ -1,6 +1,6 @@
 TODO TODO TODO 
 
-The API contains global functions for network editing, and exposes objects that wrap the corresponding SCIRun Dataflow C++ objects. 
+The API contains global functions for network editing, module state modification, and data object extraction and insertion.
 
 ### Global functions
 * `addModule("ModuleName")`
