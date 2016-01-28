@@ -2,8 +2,8 @@ TODO TODO TODO
 
 The API contains global functions for network editing, module state modification, and data object extraction and insertion.
 
-### Global functions
-## Network editing
+## Global functions
+### Network editing
 * `scirun_add_module("ModuleName")`
   * Adds a new instance of a module to the network. Returns the module ID as a string.
 * `scirun_remove_module("ModuleID")`
@@ -16,7 +16,8 @@ The API contains global functions for network editing, module state modification
   * Connects ports between two modules by index. From is the output, To is the input. 
 * `scirun_disconnect_modules("ModuleIDFrom", fromIndex, "ModuleIDTo", toIndex)`
   * Used to disconnect two modules, with the same syntax as connecting.
-## Module state editing
+
+### Module state editing
 * `scirun_get_module_state("ModuleID", "StateVariableName")`
   * Returns the value of a the specified module state variable.
 * `scirun_set_module_state("ModuleID", "StateVariableName", value)`
