@@ -28,6 +28,8 @@ The API contains global functions for network editing, module state modification
   * Returns the value of a the specified module transient state variable.
 * `scirun_set_module_transient_state("ModuleID", "StateVariableName", value)`
   * Sets the specified module transient state variable's value. Used to pass data values (strings, matrices, fields [coming soon]) back to modules.
+
+### Module input (datatype) input
 * `scirun_get_module_input_type("ModuleID", portIndex)`
   * Returns the type of the input data object on the specified port.
 * `scirun_get_module_input_object("ModuleID", "PortName")`
@@ -39,12 +41,14 @@ The API contains global functions for network editing, module state modification
 * `scirun_get_module_input_value_by_index("ModuleID", portIndex)`
   * Returns a Python object containing a copy of the data on the specified input port, by index.
 
-  //boost::python::def("scirun_set_module_input_value", &NetworkEditorPythonAPI::scirun_set_module_input_value);
-  //boost::python::def("scirun_set_module_input_value_by_index", &NetworkEditorPythonAPI::scirun_set_module_input_value_by_index);
-
-  boost::python::def("scirun_save_network", &NetworkEditorPythonAPI::saveNetwork);
-  boost::python::def("scirun_load_network", &NetworkEditorPythonAPI::loadNetwork);
-  boost::python::def("scirun_import_network", &NetworkEditorPythonAPI::importNetwork);
-  boost::python::def("scirun_quit", &SimplePythonAPI::scirun_quit);
-  boost::python::def("scirun_force_quit", &SimplePythonAPI::scirun_force_quit);
-}
+### Network file management
+* `scirun_save_network("Filename.srn5")`
+  * Saves the current network file.
+* `scirun_load_network("Filename.srn5")`
+  * Loads the specified network file.
+* `scirun_import_network("Filename.srn")`
+  * Imports the specified v4 network file.
+* `scirun_quit()`
+  * Enables quitting SCIRun after the next network execution is complete.
+* `scirun_force_quit()`
+  * Quits SCIRun immediately.
