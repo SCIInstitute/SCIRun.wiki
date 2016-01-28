@@ -1,3 +1,5 @@
+**NOTE: This API will probably be deprecated at some point, since it only works on Windows. For the newer API, please visit https://github.com/SCIInstitute/SCIRun/wiki/SCIRun-Python-API-0.2**
+
 The API contains global functions for network editing, and exposes objects that wrap the corresponding SCIRun Dataflow C++ objects. 
 
 ### Global functions
