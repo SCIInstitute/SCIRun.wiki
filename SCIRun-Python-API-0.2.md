@@ -5,13 +5,16 @@ The API contains global functions for network editing, module state modification
 ### Global functions
 * `scirun_add_module("ModuleName")`
   * Adds a new instance of a module to the network. Returns the module ID as a string.
-
-  boost::python::def("scirun_remove_module", &NetworkEditorPythonAPI::removeModule);
-  boost::python::def("scirun_execute_all", &NetworkEditorPythonAPI::executeAll);
-  boost::python::def("scirun_module_ids", &SimplePythonAPI::scirun_module_ids);
-
-  boost::python::def("scirun_connect_modules", &NetworkEditorPythonAPI::connect);
-  boost::python::def("scirun_disconnect_modules", &NetworkEditorPythonAPI::disconnect);
+* `scirun_remove_module("ModuleID")`
+  * Removes the module specified by the ID string.
+* `scirun_execute_all()`
+  * Executes the entire current network.
+* `scirun_module_ids()`
+  * Returns a list of all module ID strings in the current network.
+* `scirun_connect_modules("ModuleIDFrom", fromIndex, "ModuleIDTo", toIndex)`
+  * Connects ports between two modules by index. From is the output, To is the input. Returns a connection ID string.
+* `scirun_disconnect_modules("ModuleIDFrom", fromIndex, "ModuleIDTo", toIndex)`
+  * Used to disconnect two modules, with the same syntax as connecting.
 
   boost::python::def("scirun_get_module_state", &NetworkEditorPythonAPI::scirun_get_module_state);
   boost::python::def("scirun_set_module_state", &NetworkEditorPythonAPI::scirun_set_module_state);
