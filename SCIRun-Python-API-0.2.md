@@ -51,3 +51,7 @@ The API contains global functions for network editing, file management, module s
 * `scirun_get_module_input_value_by_index("ModuleID", portIndex)`
   * Returns a Python object containing a copy of the data on the specified input port, by index.
 
+## installing packages
+* installing numpy, scipy, and other major packages
+  * `cd "scirun_root"/bin/Externals/Install/Python_external/bin/`
+  * `./python3 -m pip install numpy`
