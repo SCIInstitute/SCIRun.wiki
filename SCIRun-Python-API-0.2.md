@@ -57,8 +57,7 @@ The API contains global functions for network editing, file management, module s
 There are many ways to install packages in python. pip is an easy way that is usually included with python.
 
 ### Installing pip
-if pip is not installed, follow these directions:
-https://pip.pypa.io/en/stable/installing/
+if pip is not installed for the scirun installation of python, follow these directions: https://pip.pypa.io/en/stable/installing/.  Be sure to use the python in `"scirun_root"/bin/Externals/Install/Python_external/bin/`
 
 ### Installing numpy, scipy, and other major packages
 *make sure that pip is installed
