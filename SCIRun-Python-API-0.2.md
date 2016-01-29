@@ -52,8 +52,17 @@ The API contains global functions for network editing, file management, module s
   * Returns a Python object containing a copy of the data on the specified input port, by index.
 
 ## Installing packages
+* If there is an installation of the packages with other python builds on the machine, the system path can be used to use those packages.  
+
+There are many ways to install packages in python. pip is an easy way that is usually included with python.
+
+### Installing pip
+if pip is not installed, follow these directions:
+https://pip.pypa.io/en/stable/installing/
+
 ### Installing numpy, scipy, and other major packages
-in the terminal:
+*make sure that pip is installed
+*in the terminal:
   * `cd "scirun_root"/bin/Externals/Install/Python_external/bin/`
   * `./python3 -m pip install numpy`
 
