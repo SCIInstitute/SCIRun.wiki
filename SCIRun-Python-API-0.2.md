@@ -61,7 +61,9 @@ in the terminal:
 in the terminal:
   * `cd "matlab_root"/extern/engines/python`
   * `"scirun_root"/bin/Externals/Install/Python_external/bin/python3.4 setup.py build --build-base="builddir" install --prefix="installdir"`
+
 Full instructions are located at http://www.mathworks.com/help/matlab/matlab_external/install-the-matlab-engine-for-python.html
   
 ## Matlab engine in SCIRun 5 (through python)
+
 In SCIRun 5, Matlab code and functions can be run using the matlab engine for python in the python console or python interface.  To do so, make sure that the matlab engine is installed (previous section). Full documentation found at http://www.mathworks.com/help/matlab/matlab-engine-for-python.html
