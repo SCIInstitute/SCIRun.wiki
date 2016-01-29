@@ -56,6 +56,7 @@ The API contains global functions for network editing, file management, module s
 in the terminal:
   * `cd "scirun_root"/bin/Externals/Install/Python_external/bin/`
   * `./python3 -m pip install numpy`
+
 ### installing Matlab engine for python in SCIRun
 full instructions at http://www.mathworks.com/help/matlab/matlab_external/install-the-matlab-engine-for-python.html
 in the terminal:
