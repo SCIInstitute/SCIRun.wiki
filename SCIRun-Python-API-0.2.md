@@ -52,15 +52,16 @@ The API contains global functions for network editing, file management, module s
   * Returns a Python object containing a copy of the data on the specified input port, by index.
 
 ## installing packages
-* installing numpy, scipy, and other major packages
-  * in terminal:
+### installing numpy, scipy, and other major packages
+in the terminal:
   * `cd "scirun_root"/bin/Externals/Install/Python_external/bin/`
   * `./python3 -m pip install numpy`
-* installing matlab engine for python in SCIRun
-  * full instructions at http://www.mathworks.com/help/matlab/matlab_external/install-the-matlab-engine-for-python.html
+### installing Matlab engine for python in SCIRun
+full instructions at http://www.mathworks.com/help/matlab/matlab_external/install-the-matlab-engine-for-python.html
+in the terminal:
   * `cd "matlab_root"/extern/engines/python`
   * `"scirun_root"/bin/Externals/Install/Python_external/bin/python3.4 setup.py build --build-base="builddir" install --prefix="installdir"`
   
-## matlab engine in SCIRun 5 (through python)
-* make sure that the matlab engine is installed (previous section)
-* full documentation found at http://www.mathworks.com/help/matlab/matlab-engine-for-python.html
+## Matlab engine in SCIRun 5 (through python)
+make sure that the matlab engine is installed (previous section). Full documentation found at http://www.mathworks.com/help/matlab/matlab-engine-for-python.html
+
