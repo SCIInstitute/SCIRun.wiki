@@ -57,6 +57,7 @@ The API contains global functions for network editing, file management, module s
      * `pythonOutput = "hello"` will send a string to the output port associated with `pythonOutput`
      * `field = inputField1` will extract a field object from the input port associated with `inputField1`
      * `outputString1 = "string concat " + inputString1` Input/Output can be combined on the same line.
+  * Note: for output variable assignment, make sure to include spaces around the `=`.
 
 ## Installing packages
 * If there is an installation of the packages with other python builds on the machine, the system path can be used to use those packages.  
