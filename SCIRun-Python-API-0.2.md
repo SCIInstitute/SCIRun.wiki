@@ -39,7 +39,7 @@ The API contains global functions for network editing, file management, module s
 * `scirun_set_module_transient_state("ModuleID", "StateVariableName", value)`
   * Sets the specified module transient state variable's value. Used to pass data values (strings, matrices, fields [coming soon]) back to modules.
 
-### Module input (datatype) input
+### Module/Datatype input
 * `scirun_get_module_input_type("ModuleID", portIndex)`
   * Returns the type of the input data object on the specified port.
 * `scirun_get_module_input_object("ModuleID", "PortName")`
@@ -50,6 +50,13 @@ The API contains global functions for network editing, file management, module s
   * Returns a special `PyDatatype` wrapper object containing a copy of the data on the specified input port, by port index.
 * `scirun_get_module_input_value_by_index("ModuleID", portIndex)`
   * Returns a Python object containing a copy of the data on the specified input port, by index.
+
+### InterfaceWithPython special syntax
+* This module lets you set input/output variable names in the module UI. Once this is done (or by using the defaults), one can use assignment syntax to read input data and send output data.
+  * Examples
+     * `pythonOutput = "hello"` will send a string to the output port associated with `pythonOutput`
+     * `field = inputField1` will extract a field object from the input port associated with `inputField1`
+     * `outputString1 = "string concat " + inputString1` Input/Output can be combined on the same line.
 
 ## Installing packages
 * If there is an installation of the packages with other python builds on the machine, the system path can be used to use those packages.  
