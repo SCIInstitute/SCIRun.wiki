@@ -1,5 +1,7 @@
 The API contains global functions for network editing, file management, module state modification, and data object extraction and insertion.
 
+Some functions are not available for execution within the `InterfaceWithPython` module, since they are not useful in that context and can cause instability. They are marked with a (*).
+
 ## Global functions
 ### Network editing
 * `scirun_add_module("ModuleName")`
