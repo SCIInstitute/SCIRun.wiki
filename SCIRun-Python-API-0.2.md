@@ -69,6 +69,8 @@ There are many ways to install packages in python. pip is an easy way that is us
 ### Installing pip
 if pip is not installed for the scirun installation of python, follow these directions: https://pip.pypa.io/en/stable/installing/.  Be sure to use the python in `"scirun_root"/bin/Externals/Install/Python_external/bin/`
 
+OSX equivalent: SCIRun.app/Contents/Frameworks/Python.framework/Versions/3.4/lib/python3.4/site-packages 
+
 ### Installing numpy, scipy, and other major packages
 * make sure that pip is installed
 * in the terminal:
