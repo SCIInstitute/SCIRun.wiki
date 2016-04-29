@@ -24,7 +24,7 @@ Some functions are not available for execution within the `InterfaceWithPython` 
   * Loads the specified network file. (*)
 * `scirun_import_network("Filename.srn")`
   * Imports the specified v4 network file. (*)
-* `scirun_quit()`
+* `scirun_quit_after_execute()`
   * Enables quitting SCIRun after the next network execution is complete. (*)
 * `scirun_force_quit()`
   * Quits SCIRun immediately. (*)
