@@ -11,7 +11,7 @@ Some functions are not available for execution within the `InterfaceWithPython` 
 * `scirun_execute_all()`
   * Executes the entire current network. (*)
 * `scirun_module_ids()`
-  * Returns a list of all module ID strings in the current network.
+  * Returns a list of all module ID strings in the current network, sorted by module creation time.
 * `scirun_connect_modules("ModuleIDFrom", fromIndex, "ModuleIDTo", toIndex)`
   * Connects ports between two modules by index. From is the output, To is the input. (*)
 * `scirun_disconnect_modules("ModuleIDFrom", fromIndex, "ModuleIDTo", toIndex)`
